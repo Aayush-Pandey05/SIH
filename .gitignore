@@ -3,3 +3,12 @@ env
 .env.local
 node_modules
 .vercel
+
+node_modules/
+.env.*.local
+!.env.example
+npm-debug.log*
+.venv/
+venv/
+__pycache__/
+*.py[cod]

@@ -3,6 +3,9 @@ name: Deploy to Vercel
 on:
   push:
     branches: [main, development]
+    paths-ignore:
+      - '**/*.md'
+      - '.gitignore'
   pull_request:
     branches: [main]
 

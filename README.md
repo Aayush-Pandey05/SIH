@@ -52,8 +52,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/jal-setu.git
-   cd jal-setu
+   git clone https://github.com/Aayush-Pandey05/SIH.git
+   cd SIH
    ```
 
 2. **Setup Backend 1 (Node.js)**
@@ -258,7 +258,7 @@ GET  /                            - Service status
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The project documentation specifies MIT. A standalone license file has not yet been included.
 
 ## 🙋‍♂️ Support
 
